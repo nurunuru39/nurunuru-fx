@@ -26,7 +26,7 @@ QUERIES = [
 HOURS = 48        # 直近何時間のニュースを出すか
 MAX_ITEMS = 60    # 最大何件出すか
 # 見出しにこれが入っているものは、ニュースではない(レートの表示ページなど)ので出さない
-SKIP = re.compile(r"=X】|為替レート・相場|為替レート・チャート|リアルタイム為替")
+SKIP = re.compile(r"【[A-Z]{6}(=X)?】|為替レート・相場|為替レート・チャート|リアルタイム為替|リアルタイム表示")
 RSS = "https://news.google.com/rss/search?q={q}&hl=ja&gl=JP&ceid=JP:ja"
 PREV = "https://raw.githubusercontent.com/nurunuru39/nurunuru-fx/data/news.json"
 UA = {"User-Agent": "Mozilla/5.0 (nurunuru-fx news)"}
