@@ -25,6 +25,8 @@ QUERIES = [
 ]
 HOURS = 48        # 直近何時間のニュースを出すか
 MAX_ITEMS = 60    # 最大何件出すか
+# 見出しにこれが入っているものは、ニュースではない(レートの表示ページなど)ので出さない
+SKIP = re.compile(r"=X】|為替レート・相場|為替レート・チャート|リアルタイム為替")
 RSS = "https://news.google.com/rss/search?q={q}&hl=ja&gl=JP&ceid=JP:ja"
 PREV = "https://raw.githubusercontent.com/nurunuru39/nurunuru-fx/data/news.json"
 UA = {"User-Agent": "Mozilla/5.0 (nurunuru-fx news)"}
@@ -60,7 +62,9 @@ def parse(xml_bytes, query):
 
 
 def key(title):
-    """同じニュースをまとめるための見出しの形(空白・記号を外す)"""
+    """同じニュースをまとめるための見出しの形。転載先が足す後ろの「(配信元)」「| コーナー名」と、空白・記号を外す"""
+    title = re.sub(r"\s*[(（][^()（）]{1,20}[)）]\s*$", "", title)
+    title = re.sub(r"\s*[|｜].*$", "", title)
     return re.sub(r"[\s　「」『』【】()()、。・:：!！?？\-ー―…]", "", title)
 
 
@@ -72,7 +76,7 @@ def build(feeds, now=None):
     for q, body in feeds:
         for x in parse(body, q):
             k = key(x["title"])
-            if x["ts"] < since or k in seen:
+            if x["ts"] < since or k in seen or SKIP.search(x["title"]):
                 continue
             seen.add(k)
             items.append(x)
