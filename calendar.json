@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-05T18:45:46Z",
+ "source": "Forex Factory",
+ "events": [
+  {
+   "date": "2026-11-29T20:05:00-05:00",
+   "country": "JPY",
+   "title": "BOJ Gov Ueda Speaks",
+   "title_ja": "日銀総裁(Ueda) 発言",
+   "holiday": false,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-04T08:30:00-05:00",
+   "country": "USD",
+   "title": "Average Hourly Earnings m/m",
+   "title_ja": "平均時給(前月比)",
+   "holiday": false,
+   "forecast": "0.3%",
+   "previous": "0.4%"
+  },
+  {
+   "date": "2026-12-04T08:30:00-05:00",
+   "country": "USD",
+   "title": "Non-Farm Employment Change",
+   "title_ja": "非農業部門雇用者数(雇用統計)",
+   "holiday": false,
+   "forecast": "92K",
+   "previous": "165K"
+  },
+  {
+   "date": "2026-12-04T08:30:00-05:00",
+   "country": "USD",
+   "title": "Unemployment Rate",
+   "title_ja": "失業率",
+   "holiday": false,
+   "forecast": "4.1%",
+   "previous": "4.1%"
+  }
+ ]
+}
