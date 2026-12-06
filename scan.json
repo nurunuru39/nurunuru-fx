@@ -1,0 +1,2268 @@
+{
+ "updated": "2026-12-07 01:45",
+ "updated_ts": 1796575542,
+ "rules": {
+  "adx_min": 20,
+  "ret_min": 50.0,
+  "ret_max": 78.6,
+  "pivot_near": 0.3,
+  "sma_n": 200,
+  "strength_top": 3,
+  "series_flat": 0.1,
+  "series_all": 0.8,
+  "nyrev_top": 2,
+  "nyrev_checks": [
+   15,
+   30,
+   45,
+   60
+  ],
+  "nyrev_confirm": 30
+ },
+ "items": [
+  {
+   "name": "EURUSD",
+   "price": 1.0829542875289917,
+   "adx4": 27.9,
+   "adx1": 27.9,
+   "dir": "down",
+   "ret": 72.4,
+   "signal": null,
+   "status": "押し目ゾーン",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 1.0925,
+     "R2": 1.0892,
+     "R1": 1.0861,
+     "P": 1.0828,
+     "S1": 1.0798,
+     "S2": 1.0765,
+     "S3": 1.0735
+    },
+    "name": "P",
+    "level": 1.0828,
+    "dist": 0.00011106,
+    "dist_atr": 0.1,
+    "near": true,
+    "atr_h1": 0.0011004
+   },
+   "sma200": {
+    "value": 1.1068,
+    "dist": -0.023864,
+    "dist_atr": 21.69,
+    "near": false,
+    "above": false
+   },
+   "confluence": true,
+   "confluence_by": [
+    "P"
+   ],
+   "swing_hi": 1.0842459201812744,
+   "swing_lo": 1.079563856124878,
+   "strength": {
+    "base": "EUR",
+    "quote": "USD",
+    "base_score": 0.194,
+    "quote_score": 0.041,
+    "base_rank": 3,
+    "quote_rank": 5,
+    "ok": false
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "NZDCAD",
+   "price": 0.7654899954795837,
+   "adx4": 54.3,
+   "adx1": 46.6,
+   "dir": "down",
+   "ret": 31.5,
+   "signal": null,
+   "status": "監視",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 0.77675,
+     "R2": 0.77361,
+     "R1": 0.76948,
+     "P": 0.76634,
+     "S1": 0.76221,
+     "S2": 0.75907,
+     "S3": 0.75494
+    },
+    "name": "P",
+    "level": 0.76634,
+    "dist": -0.00085,
+    "dist_atr": 0.76,
+    "near": false,
+    "atr_h1": 0.0011243
+   },
+   "sma200": {
+    "value": 0.78556,
+    "dist": -0.020067,
+    "dist_atr": 17.85,
+    "near": false,
+    "above": false
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "swing_hi": 0.7704700231552124,
+   "swing_lo": 0.7631999850273132,
+   "strength": {
+    "base": "NZD",
+    "quote": "CAD",
+    "base_score": -0.201,
+    "quote_score": 0.314,
+    "base_rank": 7,
+    "quote_rank": 1,
+    "ok": true
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "CHFJPY",
+   "price": 188.5,
+   "adx4": 41.5,
+   "adx1": 21.5,
+   "dir": "down",
+   "ret": 20.1,
+   "signal": null,
+   "status": "監視",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 189.78,
+     "R2": 189.42,
+     "R1": 188.92,
+     "P": 188.56,
+     "S1": 188.06,
+     "S2": 187.7,
+     "S3": 187.2
+    },
+    "name": "P",
+    "level": 188.56,
+    "dist": -0.064997,
+    "dist_atr": 0.28,
+    "near": true,
+    "atr_h1": 0.2281
+   },
+   "sma200": {
+    "value": 190.87,
+    "dist": -2.3685,
+    "dist_atr": 10.38,
+    "near": false,
+    "above": false
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "swing_hi": 189.0709991455078,
+   "swing_lo": 188.3560028076172,
+   "strength": {
+    "base": "CHF",
+    "quote": "JPY",
+    "base_score": -0.004,
+    "quote_score": 0.108,
+    "base_rank": 6,
+    "quote_rank": 4,
+    "ok": false
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "EURCAD",
+   "price": 1.540560007095337,
+   "adx4": 38.8,
+   "adx1": 22.3,
+   "dir": "down",
+   "ret": 49.9,
+   "signal": null,
+   "status": "監視",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 1.551,
+     "R2": 1.5475,
+     "R1": 1.5439,
+     "P": 1.5404,
+     "S1": 1.5369,
+     "S2": 1.5333,
+     "S3": 1.5298
+    },
+    "name": "P",
+    "level": 1.5404,
+    "dist": 0.00014333,
+    "dist_atr": 0.08,
+    "near": true,
+    "atr_h1": 0.0017756
+   },
+   "sma200": {
+    "value": 1.5665,
+    "dist": -0.025896,
+    "dist_atr": 14.58,
+    "near": false,
+    "above": false
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "swing_hi": 1.5442399978637695,
+   "swing_lo": 1.5368900299072266,
+   "strength": {
+    "base": "EUR",
+    "quote": "CAD",
+    "base_score": 0.194,
+    "quote_score": 0.314,
+    "base_rank": 3,
+    "quote_rank": 1,
+    "ok": false
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "AUDCAD",
+   "price": 0.9361299872398376,
+   "adx4": 30.7,
+   "adx1": 37.3,
+   "dir": "down",
+   "ret": 14.1,
+   "signal": null,
+   "status": "監視",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 0.95428,
+     "R2": 0.95004,
+     "R1": 0.94303,
+     "P": 0.93879,
+     "S1": 0.93178,
+     "S2": 0.92754,
+     "S3": 0.92053
+    },
+    "name": "P",
+    "level": 0.93879,
+    "dist": -0.0026567,
+    "dist_atr": 1.36,
+    "near": false,
+    "atr_h1": 0.0019474
+   },
+   "sma200": {
+    "value": 0.96562,
+    "dist": -0.029495,
+    "dist_atr": 15.15,
+    "near": false,
+    "above": false
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "swing_hi": 0.9457899928092957,
+   "swing_lo": 0.9345399737358093,
+   "strength": {
+    "base": "AUD",
+    "quote": "CAD",
+    "base_score": -0.66,
+    "quote_score": 0.314,
+    "base_rank": 8,
+    "quote_rank": 1,
+    "ok": true
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "NZDJPY",
+   "price": 86.447998046875,
+   "adx4": 29.4,
+   "adx1": 38.8,
+   "dir": "down",
+   "ret": 34.6,
+   "signal": null,
+   "status": "監視",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 87.502,
+     "R2": 87.202,
+     "R1": 86.809,
+     "P": 86.509,
+     "S1": 86.116,
+     "S2": 85.816,
+     "S3": 85.423
+    },
+    "name": "P",
+    "level": 86.509,
+    "dist": -0.060669,
+    "dist_atr": 0.37,
+    "near": false,
+    "atr_h1": 0.16231
+   },
+   "sma200": {
+    "value": 88.161,
+    "dist": -1.7128,
+    "dist_atr": 10.55,
+    "near": false,
+    "above": false
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "swing_hi": 86.9010009765625,
+   "swing_lo": 86.20800018310547,
+   "strength": {
+    "base": "NZD",
+    "quote": "JPY",
+    "base_score": -0.201,
+    "quote_score": 0.108,
+    "base_rank": 7,
+    "quote_rank": 4,
+    "ok": false
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "CADJPY",
+   "price": 112.88300323486328,
+   "adx4": 29.2,
+   "adx1": 21.3,
+   "dir": "up",
+   "ret": 36.9,
+   "signal": null,
+   "status": "監視",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 113.88,
+     "R2": 113.55,
+     "R1": 113.22,
+     "P": 112.89,
+     "S1": 112.56,
+     "S2": 112.23,
+     "S3": 111.9
+    },
+    "name": "P",
+    "level": 112.89,
+    "dist": -0.0093282,
+    "dist_atr": 0.05,
+    "near": true,
+    "atr_h1": 0.17077
+   },
+   "sma200": {
+    "value": 112.16,
+    "dist": 0.71978,
+    "dist_atr": 4.21,
+    "near": false,
+    "above": true
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "swing_hi": 113.2239990234375,
+   "swing_lo": 112.3010025024414,
+   "strength": {
+    "base": "CAD",
+    "quote": "JPY",
+    "base_score": 0.314,
+    "quote_score": 0.108,
+    "base_rank": 1,
+    "quote_rank": 4,
+    "ok": false
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "GBPAUD",
+   "price": 1.9726099967956543,
+   "adx4": 22.2,
+   "adx1": 27.9,
+   "dir": "up",
+   "ret": 12.3,
+   "signal": null,
+   "status": "監視",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 1.9994,
+     "R2": 1.9872,
+     "R1": 1.98,
+     "P": 1.9678,
+     "S1": 1.9607,
+     "S2": 1.9485,
+     "S3": 1.9413
+    },
+    "name": "P",
+    "level": 1.9678,
+    "dist": 0.00478,
+    "dist_atr": 1.73,
+    "near": false,
+    "atr_h1": 0.0027608
+   },
+   "sma200": {
+    "value": 1.9413,
+    "dist": 0.031336,
+    "dist_atr": 11.35,
+    "near": false,
+    "above": true
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "swing_hi": 1.9749900102615356,
+   "swing_lo": 1.955649971961975,
+   "strength": {
+    "base": "GBP",
+    "quote": "AUD",
+    "base_score": 0.208,
+    "quote_score": -0.66,
+    "base_rank": 2,
+    "quote_rank": 8,
+    "ok": true
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "XAGUSD",
+   "price": 46.12300109863281,
+   "adx4": 21.2,
+   "adx1": 34.0,
+   "dir": "up",
+   "ret": 14.2,
+   "signal": null,
+   "status": "監視",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 50.824,
+     "R2": 48.714,
+     "R1": 47.419,
+     "P": 45.309,
+     "S1": 44.014,
+     "S2": 41.904,
+     "S3": 40.609
+    },
+    "name": "P",
+    "level": 45.309,
+    "dist": 0.81367,
+    "dist_atr": 1.58,
+    "near": false,
+    "atr_h1": 0.5135
+   },
+   "sma200": {
+    "value": 49.334,
+    "dist": -3.2111,
+    "dist_atr": 6.25,
+    "near": false,
+    "above": false
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "swing_hi": 46.60499954223633,
+   "swing_lo": 43.20000076293945,
+   "strength": null,
+   "ny_reversal": null,
+   "pick": null
+  },
+  {
+   "name": "NZDUSD",
+   "price": 0.5380972623825073,
+   "adx4": 39.0,
+   "adx1": 17.1,
+   "dir": "down",
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 0.54419,
+     "R2": 0.54228,
+     "R1": 0.54019,
+     "P": 0.53828,
+     "S1": 0.53619,
+     "S2": 0.53428,
+     "S3": 0.53219
+    },
+    "name": "P",
+    "level": 0.53828,
+    "dist": -0.00017877,
+    "dist_atr": 0.25,
+    "near": true,
+    "atr_h1": 0.00071927
+   },
+   "sma200": {
+    "value": 0.55507,
+    "dist": -0.016969,
+    "dist_atr": 23.59,
+    "near": false,
+    "above": false
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "ADXが基準未満(レンジの可能性)",
+   "strength": {
+    "base": "NZD",
+    "quote": "USD",
+    "base_score": -0.201,
+    "quote_score": 0.041,
+    "base_rank": 7,
+    "quote_rank": 5,
+    "ok": false
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "GBPCAD",
+   "price": 1.8483799695968628,
+   "adx4": 38.5,
+   "adx1": 17.7,
+   "dir": "down",
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 1.8597,
+     "R2": 1.8553,
+     "R1": 1.852,
+     "P": 1.8476,
+     "S1": 1.8442,
+     "S2": 1.8398,
+     "S3": 1.8365
+    },
+    "name": "P",
+    "level": 1.8476,
+    "dist": 0.00079,
+    "dist_atr": 0.42,
+    "near": false,
+    "atr_h1": 0.0018673
+   },
+   "sma200": {
+    "value": 1.8744,
+    "dist": -0.026017,
+    "dist_atr": 13.93,
+    "near": false,
+    "above": false
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "ADXが基準未満(レンジの可能性)",
+   "strength": {
+    "base": "GBP",
+    "quote": "CAD",
+    "base_score": 0.208,
+    "quote_score": 0.314,
+    "base_rank": 2,
+    "quote_rank": 1,
+    "ok": false
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "USDCHF",
+   "price": 0.8521999716758728,
+   "adx4": 35.0,
+   "adx1": 17.8,
+   "dir": "up",
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 0.8603,
+     "R2": 0.8574,
+     "R1": 0.8548,
+     "P": 0.8519,
+     "S1": 0.8493,
+     "S2": 0.8464,
+     "S3": 0.8438
+    },
+    "name": "P",
+    "level": 0.8519,
+    "dist": 0.00029999,
+    "dist_atr": 0.22,
+    "near": true,
+    "atr_h1": 0.0013591
+   },
+   "sma200": {
+    "value": 0.83199,
+    "dist": 0.020211,
+    "dist_atr": 14.87,
+    "near": false,
+    "above": true
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "ADXが基準未満(レンジの可能性)",
+   "strength": {
+    "base": "USD",
+    "quote": "CHF",
+    "base_score": 0.041,
+    "quote_score": -0.004,
+    "base_rank": 5,
+    "quote_rank": 6,
+    "ok": false
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "CADCHF",
+   "price": 0.5989000201225281,
+   "adx4": 31.7,
+   "adx1": 17.9,
+   "dir": "up",
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 0.60574,
+     "R2": 0.60285,
+     "R1": 0.60073,
+     "P": 0.59784,
+     "S1": 0.59572,
+     "S2": 0.59283,
+     "S3": 0.59071
+    },
+    "name": "P",
+    "level": 0.59784,
+    "dist": 0.0010567,
+    "dist_atr": 0.72,
+    "near": false,
+    "atr_h1": 0.0014682
+   },
+   "sma200": {
+    "value": 0.58753,
+    "dist": 0.011374,
+    "dist_atr": 7.75,
+    "near": false,
+    "above": true
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "ADXが基準未満(レンジの可能性)",
+   "strength": {
+    "base": "CAD",
+    "quote": "CHF",
+    "base_score": 0.314,
+    "quote_score": -0.004,
+    "base_rank": 1,
+    "quote_rank": 6,
+    "ok": true
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "NZDCHF",
+   "price": 0.4583800137042999,
+   "adx4": 29.8,
+   "adx1": 58.0,
+   "dir": null,
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 0.46557,
+     "R2": 0.46285,
+     "R1": 0.46043,
+     "P": 0.45771,
+     "S1": 0.45529,
+     "S2": 0.45257,
+     "S3": 0.45015
+    },
+    "name": "P",
+    "level": 0.45771,
+    "dist": 0.00066668,
+    "dist_atr": 0.66,
+    "near": false,
+    "atr_h1": 0.0010105
+   },
+   "sma200": {
+    "value": 0.46169,
+    "dist": -0.0033113,
+    "dist_atr": 3.28,
+    "near": false,
+    "above": false
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "4時間足と1時間足の向きがそろっていない",
+   "strength": {
+    "base": "NZD",
+    "quote": "CHF",
+    "base_score": -0.201,
+    "quote_score": -0.004,
+    "base_rank": 7,
+    "quote_rank": 6,
+    "ok": false
+   },
+   "ny_reversal": null,
+   "pick": null
+  },
+  {
+   "name": "EURCHF",
+   "price": 0.9225599765777588,
+   "adx4": 27.6,
+   "adx1": 13.9,
+   "dir": "up",
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 0.92829,
+     "R2": 0.92581,
+     "R1": 0.92431,
+     "P": 0.92183,
+     "S1": 0.92033,
+     "S2": 0.91785,
+     "S3": 0.91635
+    },
+    "name": "P",
+    "level": 0.92183,
+    "dist": 0.00072664,
+    "dist_atr": 0.58,
+    "near": false,
+    "atr_h1": 0.0012428
+   },
+   "sma200": {
+    "value": 0.92047,
+    "dist": 0.0020915,
+    "dist_atr": 1.68,
+    "near": false,
+    "above": true
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "ADXが基準未満(レンジの可能性)",
+   "strength": {
+    "base": "EUR",
+    "quote": "CHF",
+    "base_score": 0.194,
+    "quote_score": -0.004,
+    "base_rank": 3,
+    "quote_rank": 6,
+    "ok": true
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "AUDUSD",
+   "price": 0.6585879921913147,
+   "adx4": 25.3,
+   "adx1": 17.1,
+   "dir": "down",
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 0.66972,
+     "R2": 0.66634,
+     "R1": 0.66246,
+     "P": 0.65908,
+     "S1": 0.6552,
+     "S2": 0.65182,
+     "S3": 0.64794
+    },
+    "name": "P",
+    "level": 0.65908,
+    "dist": -0.00049096,
+    "dist_atr": 0.53,
+    "near": false,
+    "atr_h1": 0.00092771
+   },
+   "sma200": {
+    "value": 0.68234,
+    "dist": -0.023754,
+    "dist_atr": 25.6,
+    "near": false,
+    "above": false
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "ADXが基準未満(レンジの可能性)",
+   "strength": {
+    "base": "AUD",
+    "quote": "USD",
+    "base_score": -0.66,
+    "quote_score": 0.041,
+    "base_rank": 8,
+    "quote_rank": 5,
+    "ok": false
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "GBPUSD",
+   "price": 1.2988362312316895,
+   "adx4": 24.7,
+   "adx1": 34.2,
+   "dir": null,
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 1.3118,
+     "R2": 1.3065,
+     "R1": 1.3026,
+     "P": 1.2973,
+     "S1": 1.2934,
+     "S2": 1.2881,
+     "S3": 1.2842
+    },
+    "name": "P",
+    "level": 1.2973,
+    "dist": 0.0015721,
+    "dist_atr": 1.21,
+    "near": false,
+    "atr_h1": 0.0012995
+   },
+   "sma200": {
+    "value": 1.3242,
+    "dist": -0.025364,
+    "dist_atr": 19.52,
+    "near": false,
+    "above": false
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "4時間足と1時間足の向きがそろっていない",
+   "strength": {
+    "base": "GBP",
+    "quote": "USD",
+    "base_score": 0.208,
+    "quote_score": 0.041,
+    "base_rank": 2,
+    "quote_rank": 5,
+    "ok": false
+   },
+   "ny_reversal": null,
+   "pick": null
+  },
+  {
+   "name": "GBPNZD",
+   "price": 2.4136600494384766,
+   "adx4": 23.6,
+   "adx1": 14.9,
+   "dir": "up",
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 2.4338,
+     "R2": 2.4246,
+     "R1": 2.4194,
+     "P": 2.4102,
+     "S1": 2.405,
+     "S2": 2.3958,
+     "S3": 2.3906
+    },
+    "name": "P",
+    "level": 2.4102,
+    "dist": 0.00345,
+    "dist_atr": 1.08,
+    "near": false,
+    "atr_h1": 0.0031898
+   },
+   "sma200": {
+    "value": 2.3856,
+    "dist": 0.02807,
+    "dist_atr": 8.8,
+    "near": false,
+    "above": true
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "ADXが基準未満(レンジの可能性)",
+   "strength": {
+    "base": "GBP",
+    "quote": "NZD",
+    "base_score": 0.208,
+    "quote_score": -0.201,
+    "base_rank": 2,
+    "quote_rank": 7,
+    "ok": true
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "AUDJPY",
+   "price": 105.7969970703125,
+   "adx4": 22.4,
+   "adx1": 19.3,
+   "dir": "down",
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 107.74,
+     "R2": 107.26,
+     "R1": 106.48,
+     "P": 106.01,
+     "S1": 105.23,
+     "S2": 104.76,
+     "S3": 103.98
+    },
+    "name": "P",
+    "level": 106.01,
+    "dist": -0.20934,
+    "dist_atr": 0.98,
+    "near": false,
+    "atr_h1": 0.21341
+   },
+   "sma200": {
+    "value": 108.38,
+    "dist": -2.5833,
+    "dist_atr": 12.1,
+    "near": false,
+    "above": false
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "ADXが基準未満(レンジの可能性)",
+   "strength": {
+    "base": "AUD",
+    "quote": "JPY",
+    "base_score": -0.66,
+    "quote_score": 0.108,
+    "base_rank": 8,
+    "quote_rank": 4,
+    "ok": false
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "EURAUD",
+   "price": 1.644070029258728,
+   "adx4": 22.3,
+   "adx1": 26.9,
+   "dir": null,
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 1.6686,
+     "R2": 1.6584,
+     "R1": 1.651,
+     "P": 1.6408,
+     "S1": 1.6334,
+     "S2": 1.6232,
+     "S3": 1.6157
+    },
+    "name": "P",
+    "level": 1.6408,
+    "dist": 0.0032534,
+    "dist_atr": 1.21,
+    "near": false,
+    "atr_h1": 0.0026826
+   },
+   "sma200": {
+    "value": 1.6217,
+    "dist": 0.022387,
+    "dist_atr": 8.35,
+    "near": false,
+    "above": true
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "4時間足と1時間足の向きがそろっていない",
+   "strength": {
+    "base": "EUR",
+    "quote": "AUD",
+    "base_score": 0.194,
+    "quote_score": -0.66,
+    "base_rank": 3,
+    "quote_rank": 8,
+    "ok": false
+   },
+   "ny_reversal": null,
+   "pick": null
+  },
+  {
+   "name": "AUDCHF",
+   "price": 0.5605300068855286,
+   "adx4": 20.6,
+   "adx1": 35.1,
+   "dir": null,
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 0.57142,
+     "R2": 0.56837,
+     "R1": 0.56459,
+     "P": 0.56154,
+     "S1": 0.55776,
+     "S2": 0.55471,
+     "S3": 0.55093
+    },
+    "name": "P",
+    "level": 0.56154,
+    "dist": -0.0010133,
+    "dist_atr": 0.59,
+    "near": false,
+    "atr_h1": 0.0017122
+   },
+   "sma200": {
+    "value": 0.56764,
+    "dist": -0.0071082,
+    "dist_atr": 4.15,
+    "near": false,
+    "above": false
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "4時間足と1時間足の向きがそろっていない",
+   "strength": {
+    "base": "AUD",
+    "quote": "CHF",
+    "base_score": -0.66,
+    "quote_score": -0.004,
+    "base_rank": 8,
+    "quote_rank": 6,
+    "ok": false
+   },
+   "ny_reversal": null,
+   "pick": null
+  },
+  {
+   "name": "USDJPY",
+   "price": 160.70599365234375,
+   "adx4": 19.3,
+   "adx1": 19.6,
+   "dir": null,
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 161.92,
+     "R2": 161.55,
+     "R1": 161.13,
+     "P": 160.75,
+     "S1": 160.33,
+     "S2": 159.95,
+     "S3": 159.53
+    },
+    "name": "P",
+    "level": 160.75,
+    "dist": -0.040339,
+    "dist_atr": 0.21,
+    "near": true,
+    "atr_h1": 0.18827
+   },
+   "sma200": {
+    "value": 158.83,
+    "dist": 1.8782,
+    "dist_atr": 9.98,
+    "near": false,
+    "above": true
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "4時間足と1時間足の向きがそろっていない",
+   "strength": {
+    "base": "USD",
+    "quote": "JPY",
+    "base_score": 0.041,
+    "quote_score": 0.108,
+    "base_rank": 5,
+    "quote_rank": 4,
+    "ok": false
+   },
+   "ny_reversal": null,
+   "pick": null
+  },
+  {
+   "name": "GBPCHF",
+   "price": 1.1067099571228027,
+   "adx4": 19.3,
+   "adx1": 19.6,
+   "dir": "up",
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 1.1151,
+     "R2": 1.1113,
+     "R1": 1.1089,
+     "P": 1.1051,
+     "S1": 1.1027,
+     "S2": 1.0989,
+     "S3": 1.0965
+    },
+    "name": "P",
+    "level": 1.1051,
+    "dist": 0.0015966,
+    "dist_atr": 1.02,
+    "near": false,
+    "atr_h1": 0.0015648
+   },
+   "sma200": {
+    "value": 1.1015,
+    "dist": 0.0052015,
+    "dist_atr": 3.32,
+    "near": false,
+    "above": true
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "ADXが基準未満(レンジの可能性)",
+   "strength": {
+    "base": "GBP",
+    "quote": "CHF",
+    "base_score": 0.208,
+    "quote_score": -0.004,
+    "base_rank": 2,
+    "quote_rank": 6,
+    "ok": true
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "EURNZD",
+   "price": 2.0121400356292725,
+   "adx4": 19.1,
+   "adx1": 18.6,
+   "dir": "up",
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 2.0308,
+     "R2": 2.0227,
+     "R1": 2.0171,
+     "P": 2.009,
+     "S1": 2.0035,
+     "S2": 1.9954,
+     "S3": 1.9898
+    },
+    "name": "P",
+    "level": 2.009,
+    "dist": 0.0030901,
+    "dist_atr": 1.2,
+    "near": false,
+    "atr_h1": 0.0025695
+   },
+   "sma200": {
+    "value": 1.9929,
+    "dist": 0.019195,
+    "dist_atr": 7.47,
+    "near": false,
+    "above": true
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "ADXが基準未満(レンジの可能性)",
+   "strength": {
+    "base": "EUR",
+    "quote": "NZD",
+    "base_score": 0.194,
+    "quote_score": -0.201,
+    "base_rank": 3,
+    "quote_rank": 7,
+    "ok": true
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "USDCAD",
+   "price": 1.4234000444412231,
+   "adx4": 18.0,
+   "adx1": 34.9,
+   "dir": "down",
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 1.4406,
+     "R2": 1.4347,
+     "R1": 1.4289,
+     "P": 1.423,
+     "S1": 1.4172,
+     "S2": 1.4113,
+     "S3": 1.4055
+    },
+    "name": "P",
+    "level": 1.423,
+    "dist": 0.0004034,
+    "dist_atr": 0.2,
+    "near": true,
+    "atr_h1": 0.0020083
+   },
+   "sma200": {
+    "value": 1.4161,
+    "dist": 0.0072567,
+    "dist_atr": 3.61,
+    "near": false,
+    "above": true
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "ADXが基準未満(レンジの可能性)",
+   "strength": {
+    "base": "USD",
+    "quote": "CAD",
+    "base_score": 0.041,
+    "quote_score": 0.314,
+    "base_rank": 5,
+    "quote_rank": 1,
+    "ok": false
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "AUDNZD",
+   "price": 1.2233099937438965,
+   "adx4": 17.4,
+   "adx1": 30.1,
+   "dir": null,
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 1.2385,
+     "R2": 1.234,
+     "R1": 1.2289,
+     "P": 1.2244,
+     "S1": 1.2193,
+     "S2": 1.2148,
+     "S3": 1.2097
+    },
+    "name": "P",
+    "level": 1.2244,
+    "dist": -0.0010833,
+    "dist_atr": 0.61,
+    "near": false,
+    "atr_h1": 0.0017627
+   },
+   "sma200": {
+    "value": 1.2289,
+    "dist": -0.0055869,
+    "dist_atr": 3.17,
+    "near": false,
+    "above": false
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "4時間足と1時間足の向きがそろっていない",
+   "strength": {
+    "base": "AUD",
+    "quote": "NZD",
+    "base_score": -0.66,
+    "quote_score": -0.201,
+    "base_rank": 8,
+    "quote_rank": 7,
+    "ok": false
+   },
+   "ny_reversal": null,
+   "pick": null
+  },
+  {
+   "name": "XAUUSD",
+   "price": 3783.300048828125,
+   "adx4": 17.3,
+   "adx1": 32.3,
+   "dir": "up",
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 4020.0,
+     "R2": 3920.9,
+     "R1": 3852.1,
+     "P": 3753.0,
+     "S1": 3684.2,
+     "S2": 3585.1,
+     "S3": 3516.3
+    },
+    "name": "P",
+    "level": 3753.0,
+    "dist": 30.3,
+    "dist_atr": 1.32,
+    "near": false,
+    "atr_h1": 22.993
+   },
+   "sma200": {
+    "value": 3895.8,
+    "dist": -112.53,
+    "dist_atr": 4.89,
+    "near": false,
+    "above": false
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "ADXが基準未満(レンジの可能性)",
+   "strength": null,
+   "ny_reversal": null,
+   "pick": null
+  },
+  {
+   "name": "EURJPY",
+   "price": 173.99600219726562,
+   "adx4": 15.8,
+   "adx1": 22.7,
+   "dir": "down",
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 174.89,
+     "R2": 174.57,
+     "R1": 174.26,
+     "P": 173.95,
+     "S1": 173.64,
+     "S2": 173.32,
+     "S3": 173.01
+    },
+    "name": "P",
+    "level": 173.95,
+    "dist": 0.04867,
+    "dist_atr": 0.24,
+    "near": true,
+    "atr_h1": 0.2001
+   },
+   "sma200": {
+    "value": 175.73,
+    "dist": -1.7336,
+    "dist_atr": 8.66,
+    "near": false,
+    "above": false
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "ADXが基準未満(レンジの可能性)",
+   "strength": {
+    "base": "EUR",
+    "quote": "JPY",
+    "base_score": 0.194,
+    "quote_score": 0.108,
+    "base_rank": 3,
+    "quote_rank": 4,
+    "ok": false
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "EURGBP",
+   "price": 0.8336499929428101,
+   "adx4": 13.7,
+   "adx1": 17.6,
+   "dir": "down",
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 0.83859,
+     "R2": 0.83737,
+     "R1": 0.83547,
+     "P": 0.83425,
+     "S1": 0.83235,
+     "S2": 0.83113,
+     "S3": 0.82923
+    },
+    "name": "P",
+    "level": 0.83425,
+    "dist": -0.00059666,
+    "dist_atr": 1.0,
+    "near": false,
+    "atr_h1": 0.00059541
+   },
+   "sma200": {
+    "value": 0.83557,
+    "dist": -0.0019159,
+    "dist_atr": 3.22,
+    "near": false,
+    "above": false
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "ADXが基準未満(レンジの可能性)",
+   "strength": {
+    "base": "EUR",
+    "quote": "GBP",
+    "base_score": 0.194,
+    "quote_score": 0.208,
+    "base_rank": 3,
+    "quote_rank": 2,
+    "ok": false
+   },
+   "ny_reversal": null,
+   "pick": {
+    "ok": true,
+    "label": "OK",
+    "reasons": [],
+    "alt": null
+   }
+  },
+  {
+   "name": "GBPJPY",
+   "price": 208.70599365234375,
+   "adx4": 11.1,
+   "adx1": 17.3,
+   "dir": null,
+   "ret": null,
+   "signal": null,
+   "status": "対象外",
+   "pivot": {
+    "from": "2026-12-04",
+    "levels": {
+     "R3": 209.93,
+     "R2": 209.41,
+     "R1": 209.06,
+     "P": 208.54,
+     "S1": 208.19,
+     "S2": 207.66,
+     "S3": 207.31
+    },
+    "name": "P",
+    "level": 208.54,
+    "dist": 0.16832,
+    "dist_atr": 0.65,
+    "near": false,
+    "atr_h1": 0.25897
+   },
+   "sma200": {
+    "value": 210.29,
+    "dist": -1.5881,
+    "dist_atr": 6.13,
+    "near": false,
+    "above": false
+   },
+   "confluence": false,
+   "confluence_by": [],
+   "reason": "4時間足と1時間足の向きがそろっていない",
+   "strength": {
+    "base": "GBP",
+    "quote": "JPY",
+    "base_score": 0.208,
+    "quote_score": 0.108,
+    "base_rank": 2,
+    "quote_rank": 4,
+    "ok": false
+   },
+   "ny_reversal": null,
+   "pick": null
+  }
+ ],
+ "errors": [],
+ "atr_n": 20,
+ "atr": {
+  "EURUSD": {
+   "d1": 0.0068719,
+   "h1": 0.0011004,
+   "today": 0.0067381,
+   "ratio": 0.98,
+   "close": 1.0813,
+   "day": "2026-12-04"
+  },
+  "GBPUSD": {
+   "d1": 0.0079116,
+   "h1": 0.0012995,
+   "today": 0.0021892,
+   "ratio": 0.28,
+   "close": 1.2988,
+   "day": "2026-12-06"
+  },
+  "AUDUSD": {
+   "d1": 0.0057431,
+   "h1": 0.00092771,
+   "today": 0.0034519,
+   "ratio": 0.6,
+   "close": 0.65859,
+   "day": "2026-12-06"
+  },
+  "NZDUSD": {
+   "d1": 0.0046573,
+   "h1": 0.00071927,
+   "today": 0.00083232,
+   "ratio": 0.18,
+   "close": 0.5381,
+   "day": "2026-12-06"
+  },
+  "USDJPY": {
+   "d1": 0.93815,
+   "h1": 0.18827,
+   "today": 0.67801,
+   "ratio": 0.72,
+   "close": 160.93,
+   "day": "2026-12-04"
+  },
+  "USDCHF": {
+   "d1": 0.0069757,
+   "h1": 0.0013591,
+   "today": 0.00607,
+   "ratio": 0.87,
+   "close": 0.85286,
+   "day": "2026-12-04"
+  },
+  "USDCAD": {
+   "d1": 0.0070282,
+   "h1": 0.0020083,
+   "today": 0.00421,
+   "ratio": 0.6,
+   "close": 1.4231,
+   "day": "2026-12-06"
+  },
+  "EURJPY": {
+   "d1": 1.1624,
+   "h1": 0.2001,
+   "today": 0.767,
+   "ratio": 0.66,
+   "close": 173.25,
+   "day": "2026-12-05"
+  },
+  "GBPJPY": {
+   "d1": 1.3904,
+   "h1": 0.25897,
+   "today": 1.004,
+   "ratio": 0.72,
+   "close": 208.64,
+   "day": "2026-12-04"
+  },
+  "AUDJPY": {
+   "d1": 1.074,
+   "h1": 0.21341,
+   "today": 1.219,
+   "ratio": 1.13,
+   "close": 106.51,
+   "day": "2026-12-04"
+  },
+  "NZDJPY": {
+   "d1": 0.79649,
+   "h1": 0.16231,
+   "today": 0.855,
+   "ratio": 1.07,
+   "close": 86.713,
+   "day": "2026-12-04"
+  },
+  "CADJPY": {
+   "d1": 0.74848,
+   "h1": 0.17077,
+   "today": 0.621,
+   "ratio": 0.83,
+   "close": 112.75,
+   "day": "2026-12-04"
+  },
+  "CHFJPY": {
+   "d1": 1.3322,
+   "h1": 0.2281,
+   "today": 0.76692,
+   "ratio": 0.58,
+   "close": 188.66,
+   "day": "2026-12-04"
+  },
+  "EURGBP": {
+   "d1": 0.0026292,
+   "h1": 0.00059541,
+   "today": 0.00308,
+   "ratio": 1.17,
+   "close": 0.83391,
+   "day": "2026-12-04"
+  },
+  "EURAUD": {
+   "d1": 0.012236,
+   "h1": 0.0026826,
+   "today": 0.01108,
+   "ratio": 0.91,
+   "close": 1.6443,
+   "day": "2026-12-06"
+  },
+  "EURNZD": {
+   "d1": 0.011362,
+   "h1": 0.0025695,
+   "today": 0.0059199,
+   "ratio": 0.52,
+   "close": 2.0123,
+   "day": "2026-12-06"
+  },
+  "EURCAD": {
+   "d1": 0.0080855,
+   "h1": 0.0017756,
+   "today": 0.00223,
+   "ratio": 0.28,
+   "close": 1.541,
+   "day": "2026-12-06"
+  },
+  "EURCHF": {
+   "d1": 0.0051765,
+   "h1": 0.0012428,
+   "today": 0.00092,
+   "ratio": 0.18,
+   "close": 0.9231,
+   "day": "2026-12-06"
+  },
+  "GBPAUD": {
+   "d1": 0.01338,
+   "h1": 0.0027608,
+   "today": 0.01431,
+   "ratio": 1.07,
+   "close": 1.9726,
+   "day": "2026-12-06"
+  },
+  "GBPNZD": {
+   "d1": 0.013518,
+   "h1": 0.0031898,
+   "today": 0.0078101,
+   "ratio": 0.58,
+   "close": 2.4137,
+   "day": "2026-12-06"
+  },
+  "GBPCAD": {
+   "d1": 0.0091094,
+   "h1": 0.0018673,
+   "today": 0.002,
+   "ratio": 0.22,
+   "close": 1.8484,
+   "day": "2026-12-06"
+  },
+  "GBPCHF": {
+   "d1": 0.0066482,
+   "h1": 0.0015648,
+   "today": 0.0014501,
+   "ratio": 0.22,
+   "close": 1.1071,
+   "day": "2026-12-06"
+  },
+  "AUDNZD": {
+   "d1": 0.0082443,
+   "h1": 0.0017627,
+   "today": 0.0051399,
+   "ratio": 0.62,
+   "close": 1.2233,
+   "day": "2026-12-06"
+  },
+  "AUDCAD": {
+   "d1": 0.0070257,
+   "h1": 0.0019474,
+   "today": 0.0087,
+   "ratio": 1.24,
+   "close": 0.93613,
+   "day": "2026-12-06"
+  },
+  "AUDCHF": {
+   "d1": 0.0059084,
+   "h1": 0.0017122,
+   "today": 0.00339,
+   "ratio": 0.57,
+   "close": 0.5612,
+   "day": "2026-12-06"
+  },
+  "NZDCAD": {
+   "d1": 0.0055202,
+   "h1": 0.0011243,
+   "today": 0.00301,
+   "ratio": 0.55,
+   "close": 0.76549,
+   "day": "2026-12-06"
+  },
+  "NZDCHF": {
+   "d1": 0.0038725,
+   "h1": 0.0010105,
+   "today": 0.00059998,
+   "ratio": 0.15,
+   "close": 0.4586,
+   "day": "2026-12-06"
+  },
+  "CADCHF": {
+   "d1": 0.0041569,
+   "h1": 0.0014682,
+   "today": 0.00142,
+   "ratio": 0.34,
+   "close": 0.5989,
+   "day": "2026-12-06"
+  },
+  "XAUUSD": {
+   "d1": 108.67,
+   "h1": 22.993,
+   "today": 168.2,
+   "ratio": 1.55,
+   "close": 3783.3,
+   "day": "2026-12-04"
+  },
+  "XAGUSD": {
+   "d1": 1.8122,
+   "h1": 0.5135,
+   "today": 3.405,
+   "ratio": 1.88,
+   "close": 46.123,
+   "day": "2026-12-04"
+  }
+ },
+ "strength": {
+  "h24": {
+   "USD": 0.041,
+   "EUR": 0.194,
+   "JPY": 0.108,
+   "GBP": 0.208,
+   "AUD": -0.66,
+   "NZD": -0.201,
+   "CAD": 0.314,
+   "CHF": -0.004
+  },
+  "h24_n": {
+   "USD": 7,
+   "EUR": 7,
+   "JPY": 7,
+   "GBP": 7,
+   "AUD": 7,
+   "NZD": 7,
+   "CAD": 7,
+   "CHF": 7
+  },
+  "h1": {
+   "USD": 0.007,
+   "EUR": -0.029,
+   "JPY": -0.005,
+   "GBP": -0.01,
+   "AUD": -0.001,
+   "NZD": 0.015,
+   "CAD": 0.009,
+   "CHF": 0.013
+  },
+  "h1_n": {
+   "USD": 7,
+   "EUR": 7,
+   "JPY": 7,
+   "GBP": 7,
+   "AUD": 7,
+   "NZD": 7,
+   "CAD": 7,
+   "CHF": 7
+  },
+  "rank": [
+   "CAD",
+   "GBP",
+   "EUR",
+   "JPY",
+   "USD",
+   "CHF",
+   "NZD",
+   "AUD"
+  ],
+  "strong": [
+   "CAD",
+   "GBP",
+   "EUR"
+  ],
+  "weak": [
+   "CHF",
+   "NZD",
+   "AUD"
+  ],
+  "pullback": [
+   "GBP",
+   "EUR"
+  ],
+  "ny": {
+   "day": "2026-12-04",
+   "london": "12/04 17:00",
+   "ny_open": "12/04 22:00",
+   "ny_close": "12/05 07:00",
+   "active": false,
+   "cands": [],
+   "hits": [],
+   "fakes": []
+  },
+  "day": {
+   "start": "12/05 07:00",
+   "times": [
+    "07:00",
+    "07:15",
+    "07:30",
+    "07:45",
+    "08:00",
+    "08:15",
+    "08:30"
+   ],
+   "series": {
+    "USD": [
+     0.0,
+     0.003,
+     0.0,
+     0.0,
+     0.0,
+     0.003,
+     0.003
+    ],
+    "EUR": [
+     0.0,
+     0.011,
+     0.01,
+     0.01,
+     0.01,
+     0.01,
+     0.01
+    ],
+    "JPY": [
+     0.0,
+     -0.025,
+     -0.026,
+     -0.026,
+     -0.026,
+     -0.026,
+     -0.026
+    ],
+    "GBP": [
+     0.0,
+     -0.003,
+     -0.004,
+     -0.004,
+     -0.004,
+     -0.003,
+     -0.003
+    ],
+    "AUD": [
+     0.0,
+     -0.003,
+     -0.004,
+     -0.004,
+     -0.004,
+     -0.003,
+     -0.003
+    ],
+    "NZD": [
+     0.0,
+     0.025,
+     0.024,
+     0.024,
+     0.024,
+     0.025,
+     0.025
+    ],
+    "CAD": [
+     0.0,
+     -0.02,
+     -0.011,
+     -0.011,
+     -0.011,
+     -0.0,
+     -0.0
+    ],
+    "CHF": [
+     0.0,
+     0.011,
+     0.01,
+     0.01,
+     0.01,
+     -0.006,
+     -0.006
+    ]
+   },
+   "marks": [
+    {
+     "name": "東京",
+     "time": "09:00",
+     "i": 8
+    },
+    {
+     "name": "ロンドン",
+     "time": "17:00",
+     "i": 40
+    },
+    {
+     "name": "NY",
+     "time": "22:00",
+     "i": 60
+    }
+   ],
+   "flip": null
+  }
+ },
+ "series": [
+  {
+   "cur": "JPY",
+   "label": "円",
+   "pairs": [
+    {
+     "name": "USDJPY",
+     "chg": -0.095,
+     "dir": "down"
+    },
+    {
+     "name": "EURJPY",
+     "chg": 0.054,
+     "dir": "flat"
+    },
+    {
+     "name": "GBPJPY",
+     "chg": 0.078,
+     "dir": "up"
+    },
+    {
+     "name": "AUDJPY",
+     "chg": -0.696,
+     "dir": "down"
+    },
+    {
+     "name": "NZDJPY",
+     "chg": -0.26,
+     "dir": "down"
+    },
+    {
+     "name": "CADJPY",
+     "chg": 0.159,
+     "dir": "up"
+    },
+    {
+     "name": "CHFJPY",
+     "chg": 0.005,
+     "dir": "flat"
+    }
+   ],
+   "up": 3,
+   "down": 2,
+   "total": 7,
+   "state": null,
+   "all": false,
+   "msg": null
+  },
+  {
+   "cur": "USD",
+   "label": "ドル",
+   "pairs": [
+    {
+     "name": "EURUSD",
+     "chg": 0.108,
+     "dir": "up"
+    },
+    {
+     "name": "GBPUSD",
+     "chg": 0.123,
+     "dir": "up"
+    },
+    {
+     "name": "AUDUSD",
+     "chg": -0.593,
+     "dir": "down"
+    },
+    {
+     "name": "NZDUSD",
+     "chg": -0.237,
+     "dir": "down"
+    },
+    {
+     "name": "USDCHF",
+     "chg": -0.007,
+     "dir": "flat"
+    },
+    {
+     "name": "USDCAD",
+     "chg": -0.206,
+     "dir": "down"
+    }
+   ],
+   "up": 2,
+   "down": 3,
+   "total": 6,
+   "state": null,
+   "all": false,
+   "msg": null
+  },
+  {
+   "cur": "EUR",
+   "label": "ユーロ",
+   "pairs": [
+    {
+     "name": "EURUSD",
+     "chg": 0.108,
+     "dir": "up"
+    },
+    {
+     "name": "EURJPY",
+     "chg": 0.054,
+     "dir": "flat"
+    },
+    {
+     "name": "EURGBP",
+     "chg": -0.002,
+     "dir": "flat"
+    },
+    {
+     "name": "EURAUD",
+     "chg": 0.756,
+     "dir": "up"
+    },
+    {
+     "name": "EURNZD",
+     "chg": 0.398,
+     "dir": "up"
+    },
+    {
+     "name": "EURCAD",
+     "chg": -0.142,
+     "dir": "down"
+    },
+    {
+     "name": "EURCHF",
+     "chg": 0.184,
+     "dir": "up"
+    }
+   ],
+   "up": 4,
+   "down": 1,
+   "total": 7,
+   "state": null,
+   "all": false,
+   "msg": null
+  },
+  {
+   "cur": "GBP",
+   "label": "ポンド",
+   "pairs": [
+    {
+     "name": "GBPUSD",
+     "chg": 0.123,
+     "dir": "up"
+    },
+    {
+     "name": "GBPJPY",
+     "chg": 0.078,
+     "dir": "up"
+    },
+    {
+     "name": "EURGBP",
+     "chg": -0.002,
+     "dir": "flat"
+    },
+    {
+     "name": "GBPAUD",
+     "chg": 0.736,
+     "dir": "up"
+    },
+    {
+     "name": "GBPNZD",
+     "chg": 0.371,
+     "dir": "up"
+    },
+    {
+     "name": "GBPCAD",
+     "chg": -0.089,
+     "dir": "down"
+    },
+    {
+     "name": "GBPCHF",
+     "chg": 0.235,
+     "dir": "up"
+    }
+   ],
+   "up": 5,
+   "down": 1,
+   "total": 7,
+   "state": null,
+   "all": false,
+   "msg": null
+  },
+  {
+   "cur": "AUD",
+   "label": "豪ドル",
+   "pairs": [
+    {
+     "name": "AUDUSD",
+     "chg": -0.593,
+     "dir": "down"
+    },
+    {
+     "name": "AUDJPY",
+     "chg": -0.696,
+     "dir": "down"
+    },
+    {
+     "name": "EURAUD",
+     "chg": 0.756,
+     "dir": "up"
+    },
+    {
+     "name": "GBPAUD",
+     "chg": 0.736,
+     "dir": "up"
+    },
+    {
+     "name": "AUDNZD",
+     "chg": -0.39,
+     "dir": "down"
+    },
+    {
+     "name": "AUDCAD",
+     "chg": -0.906,
+     "dir": "down"
+    },
+    {
+     "name": "AUDCHF",
+     "chg": -0.541,
+     "dir": "down"
+    }
+   ],
+   "up": 0,
+   "down": 7,
+   "total": 7,
+   "state": "down",
+   "all": true,
+   "msg": "豪ドルが全面安"
+  }
+ ],
+ "pick": {
+  "EURGBP": {
+   "h24": -0.002,
+   "h1": 0.005
+  },
+  "USDJPY": {
+   "h24": -0.095,
+   "h1": 0.017
+  },
+  "AUDJPY": {
+   "h24": -0.696,
+   "h1": 0.021
+  },
+  "AUDUSD": {
+   "h24": -0.593,
+   "h1": 0.0
+  }
+ }
+}

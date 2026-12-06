@@ -1,0 +1,96 @@
+{
+ "updated": "2026-12-06T16:45:42Z",
+ "source": "Forex Factory",
+ "events": [
+  {
+   "date": "2026-12-07T08:30:00-05:00",
+   "country": "EUR",
+   "title": "ECB President-Designate Hernandez de Cos Speaks",
+   "title_ja": "ECB President-Designate Hernandez de Cos 発言",
+   "holiday": false,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-08T02:03:00-05:00",
+   "country": "EUR",
+   "title": "Italian Bank Holiday",
+   "title_ja": "伊 祝日(市場休場)",
+   "holiday": true,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-09T14:00:00-05:00",
+   "country": "USD",
+   "title": "Federal Funds Rate",
+   "title_ja": "政策金利(FF金利)",
+   "holiday": false,
+   "forecast": "4.25%",
+   "previous": "4.00%"
+  },
+  {
+   "date": "2026-12-09T14:00:00-05:00",
+   "country": "USD",
+   "title": "FOMC Economic Projections",
+   "title_ja": "FOMC経済見通し",
+   "holiday": false,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-09T14:00:00-05:00",
+   "country": "USD",
+   "title": "FOMC Statement",
+   "title_ja": "FOMC声明",
+   "holiday": false,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-09T14:30:00-05:00",
+   "country": "USD",
+   "title": "FOMC Press Conference",
+   "title_ja": "FOMC記者会見",
+   "holiday": false,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-10T08:30:00-05:00",
+   "country": "USD",
+   "title": "Core CPI m/m",
+   "title_ja": "コアCPI(前月比)",
+   "holiday": false,
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "date": "2026-12-10T08:30:00-05:00",
+   "country": "USD",
+   "title": "Core CPI y/y",
+   "title_ja": "コアCPI(前年比)",
+   "holiday": false,
+   "forecast": "2.9%",
+   "previous": "2.6%"
+  },
+  {
+   "date": "2026-12-10T08:30:00-05:00",
+   "country": "USD",
+   "title": "CPI m/m",
+   "title_ja": "消費者物価指数(前月比)",
+   "holiday": false,
+   "forecast": "-0.1%",
+   "previous": "0.4%"
+  },
+  {
+   "date": "2026-12-10T08:30:00-05:00",
+   "country": "USD",
+   "title": "CPI y/y",
+   "title_ja": "消費者物価指数(前年比)",
+   "holiday": false,
+   "forecast": "3.7%",
+   "previous": "3.7%"
+  }
+ ]
+}
