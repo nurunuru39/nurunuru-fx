@@ -1,0 +1,96 @@
+{
+ "updated": "2026-12-19T19:15:49Z",
+ "source": "Forex Factory",
+ "events": [
+  {
+   "date": "2026-12-15T08:30:00-05:00",
+   "country": "USD",
+   "title": "Core PPI m/m",
+   "title_ja": "コアPPI(前月比)",
+   "holiday": false,
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "date": "2026-12-15T08:30:00-05:00",
+   "country": "USD",
+   "title": "PPI m/m",
+   "title_ja": "生産者物価指数(前月比)",
+   "holiday": false,
+   "forecast": "-0.1%",
+   "previous": "0.3%"
+  },
+  {
+   "date": "2026-12-16T08:30:00-05:00",
+   "country": "USD",
+   "title": "Core Retail Sales m/m",
+   "title_ja": "コア小売売上高(前月比)",
+   "holiday": false,
+   "forecast": "-0.1%",
+   "previous": "0.6%"
+  },
+  {
+   "date": "2026-12-16T08:30:00-05:00",
+   "country": "USD",
+   "title": "Retail Sales m/m",
+   "title_ja": "小売売上高(前月比)",
+   "holiday": false,
+   "forecast": "0.0%",
+   "previous": "0.2%"
+  },
+  {
+   "date": "2026-12-17T08:15:00-05:00",
+   "country": "EUR",
+   "title": "Main Refinancing Rate",
+   "title_ja": "政策金利(ECB)",
+   "holiday": false,
+   "forecast": "2.90%",
+   "previous": "2.65%"
+  },
+  {
+   "date": "2026-12-17T08:15:00-05:00",
+   "country": "EUR",
+   "title": "Monetary Policy Statement",
+   "title_ja": "金融政策声明",
+   "holiday": false,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-17T08:45:00-05:00",
+   "country": "EUR",
+   "title": "ECB Press Conference",
+   "title_ja": "ECB記者会見",
+   "holiday": false,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-17T21:53:00-05:00",
+   "country": "JPY",
+   "title": "BOJ Policy Rate",
+   "title_ja": "政策金利(日銀)",
+   "holiday": false,
+   "forecast": "<1.50%",
+   "previous": "<1.25%"
+  },
+  {
+   "date": "2026-12-17T21:53:00-05:00",
+   "country": "JPY",
+   "title": "Monetary Policy Statement",
+   "title_ja": "金融政策声明",
+   "holiday": false,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-18T01:30:00-05:00",
+   "country": "JPY",
+   "title": "BOJ Press Conference",
+   "title_ja": "日銀総裁 記者会見",
+   "holiday": false,
+   "forecast": "",
+   "previous": ""
+  }
+ ]
+}
