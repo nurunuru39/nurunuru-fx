@@ -1,0 +1,78 @@
+{
+ "updated": "2026-12-26T13:01:16Z",
+ "source": "Forex Factory",
+ "events": [
+  {
+   "date": "2026-12-23T08:30:00-05:00",
+   "country": "USD",
+   "title": "Core PCE Price Index m/m",
+   "title_ja": "コアPCEデフレーター(前月比)",
+   "holiday": false,
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "date": "2026-12-23T08:30:00-05:00",
+   "country": "USD",
+   "title": "Final GDP q/q",
+   "title_ja": "GDP(前期比・確報)",
+   "holiday": false,
+   "forecast": "4.3%",
+   "previous": "4.3%"
+  },
+  {
+   "date": "2026-12-23T22:44:00-05:00",
+   "country": "JPY",
+   "title": "BOJ Gov Ueda Speaks",
+   "title_ja": "日銀総裁(Ueda) 発言",
+   "holiday": false,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-24T02:02:00-05:00",
+   "country": "EUR",
+   "title": "German Bank Holiday",
+   "title_ja": "独 祝日",
+   "holiday": true,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-25T02:01:00-05:00",
+   "country": "EUR",
+   "title": "French Bank Holiday",
+   "title_ja": "仏 祝日",
+   "holiday": true,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-25T02:02:00-05:00",
+   "country": "EUR",
+   "title": "German Bank Holiday",
+   "title_ja": "独 祝日",
+   "holiday": true,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-25T02:03:00-05:00",
+   "country": "EUR",
+   "title": "Italian Bank Holiday",
+   "title_ja": "伊 祝日(市場休場)",
+   "holiday": true,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-25T08:00:00-05:00",
+   "country": "USD",
+   "title": "Bank Holiday",
+   "title_ja": "祝日(市場休場)",
+   "holiday": true,
+   "forecast": "",
+   "previous": ""
+  }
+ ]
+}
