@@ -1,0 +1,78 @@
+{
+ "updated": "2027-01-02T19:31:04Z",
+ "source": "Forex Factory",
+ "events": [
+  {
+   "date": "2026-12-30T14:00:00-05:00",
+   "country": "USD",
+   "title": "FOMC Meeting Minutes",
+   "title_ja": "FOMC議事録",
+   "holiday": false,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-30T19:00:00-05:00",
+   "country": "JPY",
+   "title": "Bank Holiday",
+   "title_ja": "祝日(市場休場)",
+   "holiday": true,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-31T02:02:00-05:00",
+   "country": "EUR",
+   "title": "German Bank Holiday",
+   "title_ja": "独 祝日",
+   "holiday": true,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-31T19:00:00-05:00",
+   "country": "JPY",
+   "title": "Bank Holiday",
+   "title_ja": "祝日(市場休場)",
+   "holiday": true,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2027-01-01T02:01:00-05:00",
+   "country": "EUR",
+   "title": "French Bank Holiday",
+   "title_ja": "仏 祝日",
+   "holiday": true,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2027-01-01T02:02:00-05:00",
+   "country": "EUR",
+   "title": "German Bank Holiday",
+   "title_ja": "独 祝日",
+   "holiday": true,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2027-01-01T02:03:00-05:00",
+   "country": "EUR",
+   "title": "Italian Bank Holiday",
+   "title_ja": "伊 祝日(市場休場)",
+   "holiday": true,
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "date": "2027-01-01T08:00:00-05:00",
+   "country": "USD",
+   "title": "Bank Holiday",
+   "title_ja": "祝日(市場休場)",
+   "holiday": true,
+   "forecast": "",
+   "previous": ""
+  }
+ ]
+}
